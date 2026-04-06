@@ -1,0 +1,27 @@
+# Exclude blockchain directory - not needed for web deployment
+
+blockchain/
+
+# Exclude .git files
+
+.git
+.github
+.gitignore
+
+# Exclude local development files
+
+.env.local
+keys.md
+README.md
+
+# Exclude test files
+
+_.test.js
+_.test.ts
+\*.test.tsx
+
+# Exclude cache/build artifacts
+
+.next
+dist
+build

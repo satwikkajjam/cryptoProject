@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* scroll bar */
+
+/* Custom Scrollbar Styles */
+@layer base {
+  /* 1. Webkit Browsers (Chrome, Safari, Edge) */
+  ::-webkit-scrollbar {
+    width: 8px; /* Makes it thin */
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f7f9f8; /* Matches your page background */
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1f7a63; /* Your primary green */
+    border-radius: 100px; /* Makes it pill-shaped/modern */
+    border: 2px solid #f7f9f8; /* Creates "padding" around the handle */
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #165e4c; /* Slightly darker green on hover */
+  }
+
+  /* 2. Firefox Support */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #1f7a63 #f7f9f8;
+  }
+}
